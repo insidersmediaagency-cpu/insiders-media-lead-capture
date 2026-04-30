@@ -61,6 +61,17 @@ const LeadForm = () => {
       return;
     }
 
+    // Fire-and-forget email notification — don't block the redirect
+    supabase.functions
+      .invoke("notify-new-lead", {
+        body: {
+          full_name: parsed.data.full_name,
+          email: parsed.data.email,
+          company_name: parsed.data.company_name,
+        },
+      })
+      .catch((err) => console.error("notify-new-lead failed:", err));
+
     window.location.href = NOTION_URL;
   };
 

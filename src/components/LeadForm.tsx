@@ -4,7 +4,7 @@ import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
 
 const NOTION_URL =
-  "https://rift-currant-80d.notion.site/How-Insurance-Agencies-Book-30-50-More-Appointments-With-AI-Without-Hiring-Reps-or-Spending-More-o-352d5acd3e0081869eace8f20e232b1d?source=copy_link";
+  "https://rift-currant-80d.notion.site/How-Insurance-Agencies-Book-30-50-More-Appointments-With-AI-Without-Hiring-Reps-or-Spending-More-o-352d5acd3e0081869eace8f20e232b1d";
 
 const leadSchema = z.object({
   full_name: z

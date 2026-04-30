@@ -23,7 +23,7 @@ const Index = () => {
         {/* Badge */}
         <div className="mt-7">
           <span className="gradient-border-pill">
-            Free Playbook for Insurance Agency Owners
+            Free Playbook for Business / Agency Owners
           </span>
         </div>
 

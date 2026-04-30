@@ -48,7 +48,11 @@ const LeadForm = () => {
     }
 
     setSubmitting(true);
-    const { error } = await supabase.from("leads").insert(parsed.data);
+    const { error } = await supabase.from("leads").insert({
+      full_name: parsed.data.full_name,
+      email: parsed.data.email,
+      company_name: parsed.data.company_name,
+    });
 
     if (error) {
       console.error("Lead insert failed:", error.message);
